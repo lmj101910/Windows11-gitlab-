@@ -342,7 +342,7 @@ sudo docker logs -f gitlab
 gitlab Reconfigured!
 ```
 
-**예상 소요 시간:** 15-20분 (E 드라이브 HDD 사용 시)
+**예상 소요 시간:** 45-70분
 
 **Ctrl + C로 로그 확인 중단 가능** (GitLab은 백그라운드 실행 계속)
 
